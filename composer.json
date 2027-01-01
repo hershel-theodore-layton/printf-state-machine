@@ -3,15 +3,16 @@
   "description": "Generate HH\\FormatString<T> state machines",
   "license": "MIT",
   "require": {
-    "hhvm": ">=5",
-    "hershel-theodore-layton/hhvm-four-shim": "<1",
-    "hershel-theodore-layton/pragma": "<1",
-    "hershel-theodore-layton/hack-compiler": ">=0.0.1 <1"
+    "hhvm": ">=5"
   },
   "require-dev": {
-    "hershel-theodore-layton/test-chain": "<1",
-    "hershel-theodore-layton/expect": "<1",
+    "hershel-theodore-layton/test-chain": ">=0.7.0 <1",
+    "hershel-theodore-layton/expect": ">=0.4.0 <1",
     "hershel-theodore-layton/portable-hack-ast-linters-server": ">=0.6.1 <1",
-    "hershel-theodore-layton/static-type-assertion-code-generator": "<2"
+    "hershel-theodore-layton/static-type-assertion-code-generator": "^1.3.0",
+    "hershel-theodore-layton/hack-compiler": ">=0.0.4 <1",
+    "hershel-theodore-layton/hhvm-four-shim": ">=0.6.4 <1",
+    "hershel-theodore-layton/type-visitor": "^1.2.3",
+    "hershel-theodore-layton/pragma": ">=0.3.0 <1"
   }
 }
